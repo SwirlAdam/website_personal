@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montage | Adam Harith</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html">Adam Harith</a>
+  <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="family.html">Family</a></li><li><a href="skills.html">Skills</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="montage.html" aria-current="page">Montage</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</div></header>
+<div class="page-title"><div class="wrap"><h1>Montage</h1><p>A slideshow of me. Use the arrows or swipe.</p></div></div>
+<main>
+<section><div class="wrap">
+  <!-- EDIT: photos are images/montage-1.jpg ... montage-6.jpg. Captions are in each figcaption. -->
+  <div class="slider css" role="region" aria-label="Photo montage">
+    <input type="radio" name="m" id="m1" checked aria-label="Slide 1"><input type="radio" name="m" id="m2" aria-label="Slide 2"><input type="radio" name="m" id="m3" aria-label="Slide 3"><input type="radio" name="m" id="m4" aria-label="Slide 4"><input type="radio" name="m" id="m5" aria-label="Slide 5"><input type="radio" name="m" id="m6" aria-label="Slide 6">
+    <div class="viewport"><div class="track">
+      <figure class="slide">
+        <div class="photo" data-label="Montage photo 1 (images/montage-1.jpg)"><img src="images/montage-1.jpg" alt="Montage photo 1" onerror="this.remove()"></div>
+        <figcaption>Photo of Komander Kesatria</figcaption>
+      </figure>
+      <figure class="slide">
+        <div class="photo" data-label="Montage photo 2 (images/montage-2.jpg)"><img src="images/montage-2.jpg" alt="Montage photo 2" onerror="this.remove()"></div>
+        <figcaption>Photo of Brass Band Family</figcaption>
+      </figure>
+      <figure class="slide">
+        <div class="photo" data-label="Montage photo 3 (images/montage-3.jpg)"><img src="images/montage-3.jpg" alt="Montage photo 3" onerror="this.remove()"></div>
+        <figcaption>Classmates</figcaption>
+      </figure>
+      <figure class="slide">
+        <div class="photo" data-label="Montage photo 4 (images/montage-4.jpg)"><img src="images/montage-4.jpg" alt="Montage photo 4" onerror="this.remove()"></div>
+        <figcaption>Photo of Cat</figcaption>
+      </figure>
+      <figure class="slide">
+        <div class="photo" data-label="Montage photo 5 (images/montage-5.jpg)"><img src="images/montage-5.jpg" alt="Montage photo 5" onerror="this.remove()"></div>
+        <figcaption>Photo of my motorcycle</figcaption>
+      </figure>
+      <figure class="slide">
+        <div class="photo" data-label="Montage photo 6 (images/montage-6.jpg)"><img src="images/montage-6.jpg" alt="Montage photo 6" onerror="this.remove()"></div>
+        <figcaption>Photo of me</figcaption>
+      </figure>
+    </div></div>
+    <div class="arrows"><label for="m6" class="arrow prev a1" aria-label="Previous slide">&#10094;</label><label for="m2" class="arrow next a1" aria-label="Next slide">&#10095;</label><label for="m1" class="arrow prev a2" aria-label="Previous slide">&#10094;</label><label for="m3" class="arrow next a2" aria-label="Next slide">&#10095;</label><label for="m2" class="arrow prev a3" aria-label="Previous slide">&#10094;</label><label for="m4" class="arrow next a3" aria-label="Next slide">&#10095;</label><label for="m3" class="arrow prev a4" aria-label="Previous slide">&#10094;</label><label for="m5" class="arrow next a4" aria-label="Next slide">&#10095;</label><label for="m4" class="arrow prev a5" aria-label="Previous slide">&#10094;</label><label for="m6" class="arrow next a5" aria-label="Next slide">&#10095;</label><label for="m5" class="arrow prev a6" aria-label="Previous slide">&#10094;</label><label for="m1" class="arrow next a6" aria-label="Next slide">&#10095;</label></div>
+    <div class="slider-foot"><span class="count c1">1 / 6</span><span class="count c2">2 / 6</span><span class="count c3">3 / 6</span><span class="count c4">4 / 6</span><span class="count c5">5 / 6</span><span class="count c6">6 / 6</span><div class="dots"><label for="m1" aria-label="Go to slide 1"></label><label for="m2" aria-label="Go to slide 2"></label><label for="m3" aria-label="Go to slide 3"></label><label for="m4" aria-label="Go to slide 4"></label><label for="m5" aria-label="Go to slide 5"></label><label for="m6" aria-label="Go to slide 6"></label></div></div>
+  </div>
+</div></section>
+</main>
+<footer>&copy; 2026 Adam Harith bin Ezani. All rights reserved.</footer>
+</body>
+</html>
